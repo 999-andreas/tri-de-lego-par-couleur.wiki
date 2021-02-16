@@ -1,3 +1,3 @@
-J'ai écrit le programme de tri des lego par leur couleur, la version actuelle n'est que théorique en effet je n'ai pas encore écrit la partie décrivant les instructions que les moteurs vont suivre pour le tri.
+J'ai écrit le programme de tri des lego par leur couleur, la version actuelle n'est que théorique, en effet je n'ai pas encore écrit la partie décrivant les instructions que les moteurs vont suivre pour le tri.
 J'ai aussi revu le code de comptage que j'avais écrit auparavant pour qu'il intègre aussi la détermination des couleur de chaque lego. 
 La prochaine étape sera donc de conceptualiser l'architecture physique de la machine afin de pouvoir compléter le programme. 
